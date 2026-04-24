@@ -1,0 +1,123 @@
+{
+  "dataset_id": 47,
+  "dataset_name": "form_f0000083",
+  "form_id": "F0000083",
+  "form_name": "Entry into Panchayat Asset Register",
+  "total_rows": 0,
+  "data_available": false,
+  "date_range": {
+    "earliest": "",
+    "latest": ""
+  },
+  "temporal_column": "createdate_dt",
+  "columns": [
+    {
+      "column_name": "createdate",
+      "display_name": "Survey Submission Date",
+      "data_type": "TIMESTAMP",
+      "is_temporal": true,
+      "is_numeric": false,
+      "is_categorical": false,
+      "is_geographic": false,
+      "chart_note": "PRIMARY date column. For timeseries charts use 'createdate_dt' (Superset calculated column), NOT this column directly."
+    },
+    {
+      "column_name": "q0000149_area_entered_into_asset_register",
+      "display_name": "Area Entered Into Asset Register",
+      "data_type": "REAL",
+      "is_temporal": false,
+      "is_numeric": true,
+      "is_categorical": false,
+      "is_geographic": false,
+      "question_name": "Area entered into Asset Register",
+      "question_type": "Number",
+      "chart_note": "NUMERIC column (REAL). Create: (1) big_number_total with SUM, (2) big_number_total with AVG."
+    },
+    {
+      "column_name": "q0000150_enter_date",
+      "display_name": "Enter Date",
+      "data_type": "TEXT",
+      "is_temporal": true,
+      "is_numeric": false,
+      "is_categorical": false,
+      "is_geographic": false,
+      "question_name": "Enter date",
+      "question_type": "Date",
+      "chart_note": "DATE column. Use as time filter."
+    },
+    {
+      "column_name": "q0000156_name_of_state",
+      "display_name": "Name Of State",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": true,
+      "question_name": "Name of State",
+      "question_type": "API - Drop Down - Admin Hierarchy",
+      "chart_note": "GEOGRAPHIC column. Use BAR chart (echarts_timeseries_bar) with groupby=['q0000156_name_of_state']."
+    },
+    {
+      "column_name": "q0000157_name_of_district",
+      "display_name": "Name Of District",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": true,
+      "question_name": "Name of District",
+      "question_type": "API - Drop Down - Admin Hierarchy",
+      "chart_note": "GEOGRAPHIC column. Use BAR chart (echarts_timeseries_bar) with groupby=['q0000157_name_of_district']."
+    },
+    {
+      "column_name": "q0000158_name_of_sub_district_or_block",
+      "display_name": "Name Of Sub District/Block",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": true,
+      "question_name": "Name of Sub-district/Block",
+      "question_type": "API - Drop Down - Admin Hierarchy",
+      "chart_note": "GEOGRAPHIC column. Use BAR chart (echarts_timeseries_bar) with groupby=['q0000158_name_of_sub_district_or_block']."
+    },
+    {
+      "column_name": "q0000159_name_of_panchayat",
+      "display_name": "Name Of Panchayat",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": true,
+      "question_name": "Name of Panchayat",
+      "question_type": "API - Drop Down - Admin Hierarchy",
+      "chart_note": "GEOGRAPHIC column. Use BAR chart (echarts_timeseries_bar) with groupby=['q0000159_name_of_panchayat']."
+    },
+    {
+      "column_name": "q0000160_name_of_village",
+      "display_name": "Name Of Village",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": true,
+      "question_name": "Name of Village",
+      "question_type": "API - Drop Down - Admin Hierarchy",
+      "chart_note": "GEOGRAPHIC column. Use BAR chart (echarts_timeseries_bar) with groupby=['q0000160_name_of_village']."
+    },
+    {
+      "column_name": "q0000497_data_collection_type",
+      "display_name": "Data Collection Type",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": false,
+      "question_name": "Data collection type",
+      "question_type": "Radio",
+      "chart_note": "CATEGORICAL column. Use PIE chart if expected low cardinality, BAR chart (echarts_timeseries_bar) if high cardinality."
+    }
+  ],
+  "row_sample": [],
+  "ai_instruction": "This form has no survey data yet. Create charts based on the schema structure only. Use configurations that will work once data is collected. For NUMERIC columns: create big_number_total charts. For GEOGRAPHIC columns: create bar charts grouped by that column. For CATEGORICAL columns with few values: create pie charts. Always use 'createdate_dt' (not 'createdate') for time axis."
+}

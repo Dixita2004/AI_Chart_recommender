@@ -1,0 +1,516 @@
+{
+  "F0000080_2026-04-23_15-58-24": [
+    {
+      "slice_name": "Name Of The Chairperson Distribution",
+      "viz_type": "echarts_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000119_name_of_the_chairperson\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\"}], \"viz_type\": \"echarts_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Total No Of Members Male — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000120_total_no_of_members_male\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000120_total_no_of_members_male)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Total No Of Members Male — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000120_total_no_of_members_male\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000120_total_no_of_members_male)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Total No Of Members Female — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000121_total_no_of_members_female\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000121_total_no_of_members_female)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Total No Of Members Female — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000121_total_no_of_members_female\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000121_total_no_of_members_female)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Number Of Management Members — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000129_number_of_management_members\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000129_number_of_management_members)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Number Of Management Members — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000129_number_of_management_members\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000129_number_of_management_members)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "No Of Male — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000130_no_of_male\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000130_no_of_male)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "No Of Male — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000130_no_of_male\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000130_no_of_male)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "No Of Female — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000131_no_of_female\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000131_no_of_female)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "No Of Female — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000131_no_of_female\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000131_no_of_female)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Name Of The Secretary Distribution",
+      "viz_type": "echarts_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000133_name_of_the_secretary\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\"}], \"viz_type\": \"echarts_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Recognition Of The Village Institution Under Secti",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000152_recognition_of_the_village_institution_under_secti\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of State",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000156_name_of_state\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of District",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000157_name_of_district\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Sub District/Block",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000158_name_of_sub_district_or_block\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Panchayat",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000159_name_of_panchayat\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Village",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000160_name_of_village\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of The Village Institution",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000171_name_of_the_village_institution\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Data Collection Type Distribution",
+      "viz_type": "pie",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000497_data_collection_type\"], \"metric\": {\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}, \"donut\": false, \"show_labels\": true, \"viz_type\": \"pie\", \"datasource\": \"44__table\"}"
+    }
+  ],
+  "F0000080_sample": [
+    {
+      "slice_name": "Total No Of Members Male — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000120_total_no_of_members_male\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000120_total_no_of_members_male)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Total No Of Members Male — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000120_total_no_of_members_male\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000120_total_no_of_members_male)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Total No Of Members Female — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000121_total_no_of_members_female\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000121_total_no_of_members_female)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Total No Of Members Female — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "44__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000121_total_no_of_members_female\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000121_total_no_of_members_female)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Recognition Of The Village Institution Under Section",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000152_recognition_of_the_village_institution_under_secti\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of State",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000156_name_of_state\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of District",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000157_name_of_district\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"44__table\"}"
+    },
+    {
+      "slice_name": "Data Collection Type Distribution",
+      "viz_type": "pie",
+      "datasource": "44__table",
+      "params": "{\"groupby\": [\"q0000497_data_collection_type\"], \"metric\": {\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}, \"donut\": false, \"show_labels\": true, \"viz_type\": \"pie\", \"datasource\": \"44__table\"}"
+    }
+  ],
+  "F0000081_2026-04-23_15-58-25": [
+    {
+      "slice_name": "Area Under Governance — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "45__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000147_area_under_governance\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000147_area_under_governance)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"45__table\"}"
+    },
+    {
+      "slice_name": "Area Under Governance — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "45__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000147_area_under_governance\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000147_area_under_governance)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"45__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of State",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "45__table",
+      "params": "{\"groupby\": [\"q0000156_name_of_state\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"45__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of District",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "45__table",
+      "params": "{\"groupby\": [\"q0000157_name_of_district\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"45__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Sub District/Block",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "45__table",
+      "params": "{\"groupby\": [\"q0000158_name_of_sub_district_or_block\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"45__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Panchayat",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "45__table",
+      "params": "{\"groupby\": [\"q0000159_name_of_panchayat\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"45__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Village",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "45__table",
+      "params": "{\"groupby\": [\"q0000160_name_of_village\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"45__table\"}"
+    },
+    {
+      "slice_name": "Data Collection Type Distribution",
+      "viz_type": "pie",
+      "datasource": "45__table",
+      "params": "{\"groupby\": [\"q0000497_data_collection_type\"], \"metric\": {\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}, \"donut\": false, \"show_labels\": true, \"viz_type\": \"pie\", \"datasource\": \"45__table\"}"
+    }
+  ],
+  "F0000082_2026-04-23_15-58-26": [
+    {
+      "slice_name": "Total Area Mappedin Acres — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "46__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000138_total_area_mappedin_acres\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000138_total_area_mappedin_acres)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Total Area Mappedin Acres — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "46__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000138_total_area_mappedin_acres\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000138_total_area_mappedin_acres)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of State",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "46__table",
+      "params": "{\"groupby\": [\"q0000156_name_of_state\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of District",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "46__table",
+      "params": "{\"groupby\": [\"q0000157_name_of_district\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Sub District/Block",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "46__table",
+      "params": "{\"groupby\": [\"q0000158_name_of_sub_district_or_block\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Panchayat",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "46__table",
+      "params": "{\"groupby\": [\"q0000159_name_of_panchayat\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Village",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "46__table",
+      "params": "{\"groupby\": [\"q0000160_name_of_village\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Area — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "46__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000164_area\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000164_area)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Area — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "46__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000164_area\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000164_area)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Revenue Plot No — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "46__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000165_revenue_plot_no\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000165_revenue_plot_no)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Revenue Plot No — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "46__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000165_revenue_plot_no\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000165_revenue_plot_no)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"46__table\"}"
+    },
+    {
+      "slice_name": "Data Collection Type Distribution",
+      "viz_type": "pie",
+      "datasource": "46__table",
+      "params": "{\"groupby\": [\"q0000497_data_collection_type\"], \"metric\": {\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}, \"donut\": false, \"show_labels\": true, \"viz_type\": \"pie\", \"datasource\": \"46__table\"}"
+    }
+  ],
+  "F0000083_2026-04-23_15-58-27": [
+    {
+      "slice_name": "Area Entered Into Asset Register — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "47__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000149_area_entered_into_asset_register\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000149_area_entered_into_asset_register)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"47__table\"}"
+    },
+    {
+      "slice_name": "Area Entered Into Asset Register — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "47__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000149_area_entered_into_asset_register\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000149_area_entered_into_asset_register)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"47__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of State",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "47__table",
+      "params": "{\"groupby\": [\"q0000156_name_of_state\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"47__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of District",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "47__table",
+      "params": "{\"groupby\": [\"q0000157_name_of_district\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"47__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Sub District/Block",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "47__table",
+      "params": "{\"groupby\": [\"q0000158_name_of_sub_district_or_block\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"47__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Panchayat",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "47__table",
+      "params": "{\"groupby\": [\"q0000159_name_of_panchayat\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"47__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Village",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "47__table",
+      "params": "{\"groupby\": [\"q0000160_name_of_village\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"47__table\"}"
+    },
+    {
+      "slice_name": "Data Collection Type Distribution",
+      "viz_type": "pie",
+      "datasource": "47__table",
+      "params": "{\"groupby\": [\"q0000497_data_collection_type\"], \"metric\": {\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}, \"donut\": false, \"show_labels\": true, \"viz_type\": \"pie\", \"datasource\": \"47__table\"}"
+    }
+  ],
+  "F0000084_2026-04-23_15-58-28": [
+    {
+      "slice_name": "Distribution by Name Of State",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "48__table",
+      "params": "{\"groupby\": [\"q0000156_name_of_state\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"48__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of District",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "48__table",
+      "params": "{\"groupby\": [\"q0000157_name_of_district\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"48__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Sub District/Block",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "48__table",
+      "params": "{\"groupby\": [\"q0000158_name_of_sub_district_or_block\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"48__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Panchayat",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "48__table",
+      "params": "{\"groupby\": [\"q0000159_name_of_panchayat\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"48__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Village",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "48__table",
+      "params": "{\"groupby\": [\"q0000160_name_of_village\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"48__table\"}"
+    },
+    {
+      "slice_name": "Data Collection Type Distribution",
+      "viz_type": "pie",
+      "datasource": "48__table",
+      "params": "{\"groupby\": [\"q0000497_data_collection_type\"], \"metric\": {\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}, \"donut\": false, \"show_labels\": true, \"viz_type\": \"pie\", \"datasource\": \"48__table\"}"
+    }
+  ],
+  "F0000085_2026-04-23_15-58-28": [
+    {
+      "slice_name": "Distribution by Name Of State",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "49__table",
+      "params": "{\"groupby\": [\"q0000156_name_of_state\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of District",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "49__table",
+      "params": "{\"groupby\": [\"q0000157_name_of_district\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Sub District/Block",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "49__table",
+      "params": "{\"groupby\": [\"q0000158_name_of_sub_district_or_block\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Panchayat",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "49__table",
+      "params": "{\"groupby\": [\"q0000159_name_of_panchayat\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Village",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "49__table",
+      "params": "{\"groupby\": [\"q0000160_name_of_village\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Mgnrega Work Codes In Numbers Distribution",
+      "viz_type": "echarts_bar",
+      "datasource": "49__table",
+      "params": "{\"groupby\": [\"q0000167_mgnrega_work_codes_in_numbers\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\"}], \"viz_type\": \"echarts_bar\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Total No Of Works — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "49__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000172_total_no_of_works\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000172_total_no_of_works)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Total No Of Works — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "49__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000172_total_no_of_works\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000172_total_no_of_works)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Total Estimate — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "49__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000173_total_estimate\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000173_total_estimate)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Total Estimate — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "49__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000173_total_estimate\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000173_total_estimate)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"49__table\"}"
+    },
+    {
+      "slice_name": "Data Collection Type Distribution",
+      "viz_type": "pie",
+      "datasource": "49__table",
+      "params": "{\"groupby\": [\"q0000497_data_collection_type\"], \"metric\": {\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}, \"donut\": false, \"show_labels\": true, \"viz_type\": \"pie\", \"datasource\": \"49__table\"}"
+    }
+  ],
+  "F0000086_2026-04-23_15-58-29": [
+    {
+      "slice_name": "Distribution by Name Of State",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "50__table",
+      "params": "{\"groupby\": [\"q0000156_name_of_state\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"50__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of District",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "50__table",
+      "params": "{\"groupby\": [\"q0000157_name_of_district\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"50__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Sub District/Block",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "50__table",
+      "params": "{\"groupby\": [\"q0000158_name_of_sub_district_or_block\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"50__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Panchayat",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "50__table",
+      "params": "{\"groupby\": [\"q0000159_name_of_panchayat\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"50__table\"}"
+    },
+    {
+      "slice_name": "Distribution by Name Of Village",
+      "viz_type": "echarts_timeseries_bar",
+      "datasource": "50__table",
+      "params": "{\"groupby\": [\"q0000160_name_of_village\"], \"metrics\": [{\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}], \"granularity_sqla\": \"createdate_dt\", \"time_grain_sqla\": \"P1M\", \"viz_type\": \"echarts_timeseries_bar\", \"datasource\": \"50__table\"}"
+    },
+    {
+      "slice_name": "No Of Works Implemented — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "50__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000174_no_of_works_implemented\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000174_no_of_works_implemented)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"50__table\"}"
+    },
+    {
+      "slice_name": "No Of Works Implemented — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "50__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000174_no_of_works_implemented\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000174_no_of_works_implemented)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"50__table\"}"
+    },
+    {
+      "slice_name": "Total Cost Leveraged — Total (SUM)",
+      "viz_type": "big_number_total",
+      "datasource": "50__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000175_total_cost_leveraged\", \"type\": \"REAL\"}, \"aggregate\": \"SUM\", \"label\": \"SUM(q0000175_total_cost_leveraged)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"50__table\"}"
+    },
+    {
+      "slice_name": "Total Cost Leveraged — Average (AVG)",
+      "viz_type": "big_number_total",
+      "datasource": "50__table",
+      "params": "{\"metric\": {\"expressionType\": \"SIMPLE\", \"column\": {\"column_name\": \"q0000175_total_cost_leveraged\", \"type\": \"REAL\"}, \"aggregate\": \"AVG\", \"label\": \"AVG(q0000175_total_cost_leveraged)\", \"hasCustomLabel\": false}, \"viz_type\": \"big_number_total\", \"datasource\": \"50__table\"}"
+    },
+    {
+      "slice_name": "Data Collection Type Distribution",
+      "viz_type": "pie",
+      "datasource": "50__table",
+      "params": "{\"groupby\": [\"q0000497_data_collection_type\"], \"metric\": {\"expressionType\": \"SIMPLE\", \"column\": null, \"aggregate\": \"COUNT\", \"label\": \"COUNT(*)\", \"hasCustomLabel\": false}, \"donut\": false, \"show_labels\": true, \"viz_type\": \"pie\", \"datasource\": \"50__table\"}"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Core API framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+
+# Local LLM inference (GGUF models)
+llama-cpp-python>=0.2.56
+
+# HuggingFace model download
+huggingface-hub>=0.20.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0

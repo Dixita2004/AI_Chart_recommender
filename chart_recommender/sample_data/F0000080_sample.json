@@ -1,0 +1,96 @@
+{
+  "dataset_id": 44,
+  "dataset_name": "form_f0000080",
+  "form_id": "F0000080",
+  "form_name": "Formation of Village Institution and Recognisation",
+  "total_rows": 0,
+  "data_available": false,
+  "date_range": { "earliest": "", "latest": "" },
+  "temporal_column": "createdate_dt",
+  "columns": [
+    {
+      "column_name": "createdate",
+      "display_name": "Survey Submission Date",
+      "data_type": "TIMESTAMP",
+      "is_temporal": true,
+      "is_numeric": false,
+      "is_categorical": false,
+      "is_geographic": false,
+      "chart_note": "PRIMARY date column. For timeseries charts use 'createdate_dt'."
+    },
+    {
+      "column_name": "q0000120_total_no_of_members_male",
+      "display_name": "Total No Of Members Male",
+      "data_type": "REAL",
+      "is_temporal": false,
+      "is_numeric": true,
+      "is_categorical": false,
+      "is_geographic": false,
+      "question_name": "Total no. of members male",
+      "question_type": "Number",
+      "chart_note": "NUMERIC column (REAL). Create big_number_total charts."
+    },
+    {
+      "column_name": "q0000121_total_no_of_members_female",
+      "display_name": "Total No Of Members Female",
+      "data_type": "REAL",
+      "is_temporal": false,
+      "is_numeric": true,
+      "is_categorical": false,
+      "is_geographic": false,
+      "question_name": "Total no. of members female",
+      "question_type": "Number",
+      "chart_note": "NUMERIC column (REAL). Create big_number_total charts."
+    },
+    {
+      "column_name": "q0000152_recognition_of_the_village_institution_under_secti",
+      "display_name": "Recognition Of The Village Institution Under Section",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": true,
+      "question_name": "Recognition of the Village Institution under section",
+      "question_type": "Select Box",
+      "chart_note": "GEOGRAPHIC column. Use BAR chart."
+    },
+    {
+      "column_name": "q0000156_name_of_state",
+      "display_name": "Name Of State",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": true,
+      "question_name": "Name of State",
+      "question_type": "API - Drop Down - Admin Hierarchy",
+      "chart_note": "GEOGRAPHIC column. Use BAR chart."
+    },
+    {
+      "column_name": "q0000157_name_of_district",
+      "display_name": "Name Of District",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": true,
+      "question_name": "Name of District",
+      "question_type": "API - Drop Down - Admin Hierarchy",
+      "chart_note": "GEOGRAPHIC column. Use BAR chart."
+    },
+    {
+      "column_name": "q0000497_data_collection_type",
+      "display_name": "Data Collection Type",
+      "data_type": "TEXT",
+      "is_temporal": false,
+      "is_numeric": false,
+      "is_categorical": true,
+      "is_geographic": false,
+      "question_name": "Data collection type",
+      "question_type": "Radio",
+      "chart_note": "CATEGORICAL column. Pie chart if low cardinality."
+    }
+  ],
+  "row_sample": [],
+  "ai_instruction": "This form has no survey data yet. Create charts based on schema structure only."
+}
